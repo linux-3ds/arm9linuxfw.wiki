@@ -1,1 +1,3 @@
-Welcome to the arm9linuxfw wiki!
+# How to Build
+
+TODO
